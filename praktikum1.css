@@ -1,0 +1,51 @@
+/* ===== Element selector (1) ===== */
+body {
+    background-color: #f4bdbf;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* ===== Element selector (2) ===== */
+h1 {
+    color: #fbfbfb;
+    font-size: 28px;
+    text-align: center;
+}
+
+p {
+    font-size: 18px;
+    color: #141414;
+    line-height: 1.6;
+}
+
+#kartu-biodata {
+    background-color: lch(87.58% 15.09 353.93);
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    width: 350px;
+}
+
+.label {
+    font-weight: bold;
+    color: #fbfbfb;
+}
+
+.motto {
+    margin-top: 20px;
+    font-style: italic;
+    color: #f40404;
+}
+.foto-profil {
+    display: block;
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 0 auto 15px auto;
+    border: 3px solid #fbfbfb;
+}
